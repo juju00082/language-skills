@@ -30,6 +30,10 @@ Progress logging is optional. The skills can write a short recap in the chat, or
 - For `japanese-n1-reading`, if the source article will not open, the skill should pick another piece or wait — not invent a story.
 - Both skills wait for the learner to answer before giving keys or model answers.
 
+### Study methods (inspired by Hanabira)
+
+Some review habits — a due queue rated easy / medium / hard, sentence mining (save the word with its source sentence), level tags, short grammar-point cards, and a rough known-word coverage estimate — follow ideas used on [Hanabira](https://hanabira.org). The skills borrow *methods* only and do not copy Hanabira's lesson text. Hanabira's code is MIT-licensed; its in-house content is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (credit [hanabira.org](https://hanabira.org) if you use that content). Core study tools on the site are free; some tools for your own videos or text need a paid Supporter plan.
+
 ## License
 
 [MIT](LICENSE). Copyright (c) 2026 juju00082.
@@ -45,4 +49,6 @@ Progress logging is optional. The skills can write a short recap in the chat, or
 
 **用法：** 把对应文件夹复制到你所用助手的 skills 目录（具体路径因产品而异，请查看该产品关于 skill / `SKILL.md` 的说明），然后在对话里请助手开始相应练习。多数工具会读取 `SKILL.md`；若要使用中文版，请指向 `SKILL.zh-CN.md`。
 
-进度记录是可选的，可以只留在对话里，也可以写入 Notion 等笔记应用。听力请配合 [官网既出问题](https://www.topik.go.kr/TWSTDY/TWSTDY0090.do) 的音频。许可为 MIT。
+进度记录是可选的，可以只留在对话里，也可以写入 Notion 等笔记应用。听力请配合 [官网既出问题](https://www.topik.go.kr/TWSTDY/TWSTDY0090.do) 的音频。
+
+部分复习方法（到期队列、整句摘录、等级标记、语法卡片、已知词覆盖率）参考了 [Hanabira](https://hanabira.org) 的做法，只借鉴方法，不复制其课文。许可为 MIT。
