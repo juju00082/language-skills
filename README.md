@@ -1,22 +1,48 @@
 # language-skills
 
-个人语言学习用的 Agent Skill（`SKILL.md`）。说明用中文，例句用目标语言。
+Agent skills for self-study language practice. Each skill is a folder with a `SKILL.md` file that an AI assistant can load and follow.
 
-目前包含两个技能，尚未在日常里长期测试，可以之后再改。
+The default (`SKILL.md`) is in English. Explanations are meant to follow **whatever language the learner writes in**; example sentences stay in Korean or Japanese. A Chinese original of each skill is kept beside it as `SKILL.zh-CN.md`.
 
-## 技能
+## Skills
 
-| 目录 | 用途 |
+| Folder | What it does |
 | --- | --- |
-| [topik-3-korean](topik-3-korean/SKILL.md) | 24 周 TOPIK II 备考，目标 3级（PBT 总分 120/300）。每周 3–4 次、每次 1–2 小时。已会한글。分阅读、听力、写作+模考三阶段，不练口语。进度记到 Notion。 |
-| [japanese-n1-reading](japanese-n1-reading/SKILL.md) | 隔日一次的 N2–N1 阅读。必须用真实文章（新闻 / 社论 / 随笔 / 商务经济轮换），再做选择题、词汇语法和一两句日语回答。适合定时 routine。进度记到 Notion。 |
+| [topik-3-korean](topik-3-korean/SKILL.md) | A 24-week TOPIK II plan toward level 3 (PBT total 120/300). For learners who already read Hangul. Three to four sessions a week, 1–2 hours each: reading, then listening, then writing and timed full mocks. Not a speaking course. |
+| [japanese-n1-reading](japanese-n1-reading/SKILL.md) | Every-other-day N2–N1 reading. Uses a real article (news / editorial / essay / business-economics, in rotation), then multiple-choice questions, vocabulary/grammar, and a 2–3 sentence Japanese response. Designed to be started by a scheduled routine. Never invents a fake article. |
 
-## 使用注意
+Chinese versions: [topik-3-korean/SKILL.zh-CN.md](topik-3-korean/SKILL.zh-CN.md), [japanese-n1-reading/SKILL.zh-CN.md](japanese-n1-reading/SKILL.zh-CN.md).
 
-- `topik-3-korean` 的听力请配合 [官网既出问题](https://www.topik.go.kr/TWSTDY/TWSTDY0090.do) 的音频，不要把模型生成的文本当成考试录音。
-- `japanese-n1-reading` 不会编造假报道；打不开原文时应换篇或改天。
-- 两个技能都按「先作答，再讲解」设计，并把错题、词汇记到 Notion（需先约定或授权进度页）。
+## How to install and use
 
-## 许可
+These follow the usual Agent Skill layout: one folder per skill, with `SKILL.md` at the top of that folder.
 
-仅供个人学习使用。
+1. Clone or download this repository.
+2. Copy the skill folder you want (`topik-3-korean` or `japanese-n1-reading`) into your assistant's **skills directory**. The exact path depends on the product; check that product's documentation for "skills" or `SKILL.md`.
+3. Start a new chat and ask to begin a TOPIK study session or an N1 reading lesson. The assistant should pick up the skill from its description. If it does not, point it at the folder or attach `SKILL.md`.
+4. Most tools load `SKILL.md` (the English file) by default. To use the Chinese text instead, point the assistant at `SKILL.zh-CN.md` or ask it to follow that file.
+
+Progress logging is optional. The skills can write a short recap in the chat, or save the same structure in a notes app such as Notion if you ask them to.
+
+### Notes
+
+- For `topik-3-korean` listening, use official audio from the [TOPIK past-paper page](https://www.topik.go.kr/TWSTDY/TWSTDY0090.do). Model-generated text is not exam audio.
+- For `japanese-n1-reading`, if the source article will not open, the skill should pick another piece or wait — not invent a story.
+- Both skills wait for the learner to answer before giving keys or model answers.
+
+## License
+
+[MIT](LICENSE). Copyright (c) 2026 juju00082.
+
+---
+
+## 中文说明
+
+这是两个可供 AI 助手加载的语言学习 skill。默认的 `SKILL.md` 是英文，讲解应跟着学习者使用的语言走；韩语/日语例句保持原文。每个目录里的 `SKILL.zh-CN.md` 是中文原稿。
+
+- **topik-3-korean**：24 周 TOPIK II 备考，目标 3 级（PBT 总分 120/300）。已会한글。每周 3–4 次、每次 1–2 小时，分阅读、听力、写作和模考，不练口语。
+- **japanese-n1-reading**：隔日一次的 N2–N1 阅读。必须用真实文章（新闻 / 社论 / 随笔 / 商务经济轮换），再做选择题、词汇语法和 2–3 句日语回答。也可由定时任务启动。
+
+**用法：** 把对应文件夹复制到你所用助手的 skills 目录（具体路径因产品而异，请查看该产品关于 skill / `SKILL.md` 的说明），然后在对话里请助手开始相应练习。多数工具会读取 `SKILL.md`；若要使用中文版，请指向 `SKILL.zh-CN.md`。
+
+进度记录是可选的，可以只留在对话里，也可以写入 Notion 等笔记应用。听力请配合 [官网既出问题](https://www.topik.go.kr/TWSTDY/TWSTDY0090.do) 的音频。许可为 MIT。
