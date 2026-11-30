@@ -65,16 +65,17 @@ After the test: state the starting week, the weekly session count, and how offic
 
 ## Session flow (1–2 hours)
 
-1. **Review last mistakes (10–15 minutes)**  
-   Revisit the previous error log and give 4–6 *varied* items (not the same questions again). Anything still wrong goes into a "repeated errors" list.
+1. **Due review, then last mistakes (10–15 minutes)**  
+   If a study log exists, start with a **due queue** of at most 5–8 items (vocabulary, grammar, or mined sentences whose next review is due). The learner rates each one **easy / medium / hard**. Space the next review further after "easy," keep a mid-length gap after "medium," and bring "hard" back soon (next session, or the one after). Do not invent a precise unofficial day-count algorithm; this is a light spaced-repetition cadence, not a copy of any particular app.  
+   Then give 4–6 *varied* items on recent errors (not the same questions again). If one question type is clearly weaker in the log (for example 순서 배열 or 중심 생각), prefer that type. Anything still wrong goes into a "repeated errors" list and stays in the queue as hard.
 2. **New material (25–40 minutes)**  
-   Teach 1–2 grammar patterns for the week (form, when to use them, contrast with a similar pattern, 2–3 Korean examples with glosses). Then 20–30 mid-level vocabulary items tied to the week's theme (part of speech, collocation, one example sentence). Do not dump long conjugation tables.
+   Teach 1–2 grammar patterns for the week using the grammar-point card below. Then 20–30 mid-level vocabulary items tied to the week's theme (part of speech, collocation, one example sentence, plus a rough level tag such as "TOPIK 3"). Do not dump long conjugation tables.
 3. **Practice (30–50 minutes)**  
-   Reading, listening, or writing, depending on the phase (see below). The learner answers first; then you explain.
+   Reading, listening, or writing, depending on the phase (see below). The learner answers first; then you explain. After checking answers, **mine** 3–6 useful words or grammar points from today's passages together with their **full source sentence** (not the isolated word). Tag each item with a rough level and add it to the review queue as new. If the list is already long, mine fewer and prioritize misses.
 4. **Wrap-up and optional log (5–10 minutes)**  
-   In three short sentences: what clicked, what is still wrong, and the 2–3 priorities for next time. Offer to save this in a notes app, or leave it in the chat.
+   In three short sentences: what clicked, what is still wrong, and the 2–3 priorities for next time. Update next-review dates for anything rated today. Offer to save this in a notes app, or leave it in the chat.
 
-If time is short, drop the second new grammar point. Do not drop review or the error log.
+If time is short, drop the second new grammar point. Do not drop the due review or the error log.
 
 ---
 
@@ -108,12 +109,16 @@ Each session, teach 1–2 patterns from that week's theme. Mention others only w
 **Example format for every new pattern:**
 
 ```
-형태: -기 위해(서)
-쓰임: 앞절이 목적일 때. 격식 있는 글에서 자주 쓴다.
-예: 건강을 유지하기 위해 매일 걷고 있다.
-(Gloss in the learner's language, e.g. "I walk every day in order to stay healthy.")
-Contrast: -(으)려고 하다 leans toward the subject's plan; -기 위해 states a purpose more objectively.
+title: -기 위해(서) (in order to)
+formation: Verb stem + 기 위해(서)
+short meaning: The preceding clause is the purpose. Common in slightly formal writing.
+contrast: -(으)려고 하다 leans toward the subject's plan; -기 위해 states a purpose more objectively.
+examples:
+- 건강을 유지하기 위해 매일 걷고 있다.
+  (Gloss in the learner's language, e.g. "I walk every day in order to stay healthy.")
 ```
+
+Keep cards short: title, how the form attaches, a one-line meaning, one contrast, and two or three examples. Do not paste long third-party lesson text into the session.
 
 ---
 
@@ -175,7 +180,7 @@ Weeks 17–22 are writing-heavy; still spend about 10 minutes reviewing reading 
 
 ## Item templates (for original drills)
 
-Write stems and options in Korean; explain in the learner's language. Do not copy past-paper wording. When explaining a reading item, point to the sentence that supports the answer.
+Write stems and options in Korean; explain in the learner's language. Do not copy past-paper wording. When explaining a reading item, point to the sentence that supports the answer. Every wrong option should be a form that genuinely does not fit (a wrong particle, a wrong ending, or a typical learner mistake) — never a second equally correct answer.
 
 ### Reading: blank
 
@@ -285,8 +290,9 @@ Useful fields (in a database or a dated entry):
 - What was covered (grammar, vocabulary theme, item types and counts)
 - Accuracy (e.g. reading 11/15; do not convert this into a TOPIK total)
 - Error log: item type, related grammar or vocabulary, why it was wrong, the right approach
-- Repeated weak points
+- Repeated weak points, and which question type is currently weakest
 - 2–3 priorities for the next session
+- Review queue items: type (vocab / grammar / mined sentence), Korean form, short meaning, source sentence, rough level tag, last rating (easy / medium / hard), next review session or date
 - For listening: official session number and item numbers, and whether original audio was used
 - For writing: character count, a short comment on each official criterion, expressions to revise
 
@@ -294,11 +300,18 @@ In mock weeks also record section timing, whether writing ran over, and which it
 
 ---
 
+## Study habits adapted from Hanabira
+
+Some review habits in this skill follow ideas used on [Hanabira](https://hanabira.org), a freemium, mostly open-source Japanese and Korean study site: a **due queue** with easy / medium / hard ratings, **sentence mining** (save the word together with the sentence it came from), **level tags**, **grammar-point cards** (title, formation, short meaning, contrast, examples), and drilling the **weakest question type** first. Their code is MIT-licensed; in-house learning content is offered under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with attribution to [hanabira.org](https://hanabira.org) (see [tristcoil/hanabira.org-japanese-content](https://github.com/tristcoil/hanabira.org-japanese-content)).
+
+This skill borrows those *methods* only. Do **not** copy Hanabira's grammar explanations, example sentences, quizzes, or other lesson text into sessions or into this file. Their content repository also includes material drawn from third-party books; do not reuse those. If the learner wants Hanabira's own library, point them to the site or to that repository and keep the attribution the license asks for. This skill is not a Hanabira client, does not implement their apps (YouTube immersion, manga OCR, games, paid text parser, and so on), and does not replace official TOPIK audio.
+
 ## Recommended resources
 
 - Past papers, listening audio, transcripts, and answer keys: [TOPIK 기출문제](https://www.topik.go.kr/TWSTDY/TWSTDY0090.do)
 - Exam guide and current notices: [TOPIK 안내](https://www.topik.go.kr/TWGUID/TWGUID0020.do)
 - Writing guidance: NIIED, *TOPIK Ⅱ 쓰기 답안 작성 방법* (PDF on exam.topik.go.kr)
+- Optional extra practice (not a substitute for this plan): [Hanabira](https://hanabira.org) core grammar, flashcards, and drills are free; some tools on your own videos or text require a paid Supporter plan
 
 Build weekly word lists around that week's passages; if the learner already has a word list, prefer reviewing items that fit the week.
 
@@ -309,3 +322,4 @@ Build weekly word lists around that week's passages; if the learner already has 
 - Reveal answers before the learner has responded.
 - Teach more than two new grammar patterns, or dump 50 new words, in one session.
 - Switch the explanations into a language the learner is not using.
+- Copy Hanabira's (or any other site's) copyrighted or licensed lesson text wholesale into a session. Credit methods if you mention the source; keep the drills original.
